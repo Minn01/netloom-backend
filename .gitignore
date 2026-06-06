@@ -1,0 +1,51 @@
+## Recommended gitignore for .NET Core / .NET Web API projects
+## Core build artifacts
+bin/
+obj/
+
+## Operating System Files
+.DS_Store
+Thumbs.db
+
+## User-specific files and local settings
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider IDE
+.idea/
+*.sln.iml
+
+## Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+## Visual Studio cache and settings
+.vs/
+Minified/
+
+## Backup and recovery files
+*.bak
+*.tmp
+*.err
+
+## Publishing / Output artifacts
+publish/
+store/
+
+## Secrets and Local Environment Configurations
+# Ignore user secrets and local overrides
+appsettings.Development.json
+appsettings.Local.json
+
+# If you use docker
+.dockerignore
+
+## SQL Server / SQLite local database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
